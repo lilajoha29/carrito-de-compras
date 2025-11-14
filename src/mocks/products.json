@@ -1,0 +1,217 @@
+{
+
+    "products":[
+
+        {
+
+            "id":"p01",
+
+            "title":"Cámara IP 1080p",
+
+            "price":299900,
+
+            "stock":8,
+
+            "image":"/assets/Cámara IP 1080p.jpg"
+
+        },
+
+        {
+
+            "id":"p02",
+
+            "title":"NVR 8 Canales",
+
+            "price":899900,
+
+            "stock":3,
+
+            "image":"/assets/NVR 8 Canales.jpg"
+
+        },
+
+        {
+
+            "id":"p03",
+
+            "title":"Cable UTP Cat6 305m",
+
+            "price":449900,
+
+            "stock":0,
+
+            "image":"../../assets/Cable UTP Cat6 305m.jpg"
+
+        },
+        {
+
+            "id":"p04",
+
+            "title":"Cámara IP 1080p",
+
+            "price":299900,
+
+            "stock":8,
+
+            "image":"/assets/Cámara IP 1080p.jpg"
+
+        },
+
+        {
+
+            "id":"p05",
+
+            "title":"NVR 8 Canales",
+
+            "price":899900,
+
+            "stock":3,
+
+            "image":"/assets/NVR 8 Canales.jpg"
+
+        },
+
+        {
+
+            "id":"p06",
+
+            "title":"Cable UTP Cat6 305m",
+
+            "price":449900,
+
+            "stock":0,
+
+            "image":"../../assets/Cable UTP Cat6 305m.jpg"
+
+        },
+        {
+
+            "id":"p07",
+
+            "title":"Cámara IP 1080p",
+
+            "price":299900,
+
+            "stock":8,
+
+            "image":"/assets/Cámara IP 1080p.jpg"
+
+        },
+
+        {
+
+            "id":"p08",
+
+            "title":"NVR 8 Canales",
+
+            "price":899900,
+
+            "stock":3,
+
+            "image":"/assets/NVR 8 Canales.jpg"
+
+        },
+
+        {
+
+            "id":"p09",
+
+            "title":"Cable UTP Cat6 305m",
+
+            "price":449900,
+
+            "stock":0,
+
+            "image":"../../assets/Cable UTP Cat6 305m.jpg"
+
+        },
+        {
+
+            "id":"p10",
+
+            "title":"Cámara IP 1080p",
+
+            "price":299900,
+
+            "stock":8,
+
+            "image":"/assets/Cámara IP 1080p.jpg"
+
+        },
+
+        {
+
+            "id":"p11",
+
+            "title":"NVR 8 Canales",
+
+            "price":899900,
+
+            "stock":3,
+
+            "image":"/assets/NVR 8 Canales.jpg"
+
+        },
+
+        {
+
+            "id":"p12",
+
+            "title":"Cable UTP Cat6 305m",
+
+            "price":449900,
+
+            "stock":0,
+
+            "image":"../../assets/Cable UTP Cat6 305m.jpg"
+
+        },
+        {
+
+            "id":"p13",
+
+            "title":"Cámara IP 1080p",
+
+            "price":299900,
+
+            "stock":8,
+
+            "image":"/assets/Cámara IP 1080p.jpg"
+
+        },
+
+        {
+
+            "id":"p14",
+
+            "title":"NVR 8 Canales",
+
+            "price":899900,
+
+            "stock":3,
+
+            "image":"/assets/NVR 8 Canales.jpg"
+
+        },
+
+        {
+
+            "id":"p15",
+
+            "title":"Cable UTP Cat6 305m",
+
+            "price":449900,
+
+            "stock":0,
+
+            "image":"../../assets/Cable UTP Cat6 305m.jpg"
+
+        }
+
+    ],
+
+    "shipping":15000,
+
+    "taxRate":0.19
+
+}
